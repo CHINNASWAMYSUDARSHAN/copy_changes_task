@@ -1,0 +1,1 @@
+file2 in master inside dev1
