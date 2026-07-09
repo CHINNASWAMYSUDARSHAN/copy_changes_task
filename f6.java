@@ -1,0 +1,1 @@
+file6 in master inside dev1
